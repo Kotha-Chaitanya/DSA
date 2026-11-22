@@ -1,24 +1,41 @@
 class Solution {
-    public List<Integer> luckyNumbers(int[][] arr) {
-        int maxOfRowMins = Integer.MIN_VALUE;
-        for (int i = 0; i < arr.length; i++) {
-            int rowMin = Integer.MAX_VALUE;
-            for (int j = 0; j < arr[i].length; j++) {
-                rowMin = Math.min(rowMin, arr[i][j]);
+    public List<Integer> luckyNumbers(int[][] matrix) {
+
+        List<Integer> ans = new ArrayList<>();
+
+        for(int i = 0; i < matrix.length; i++)
+        {
+            int min = matrix[i][0];
+            int col = 0;
+
+            // Find minimum in the current row
+            for(int j = 0; j < matrix[0].length; j++)
+            {
+                if(matrix[i][j] < min)
+                {
+                    min = matrix[i][j];
+                    col = j;
+                }
             }
-            maxOfRowMins = Math.max(maxOfRowMins, rowMin);
-        }
-        int minOfColMaxs = Integer.MAX_VALUE;
-        for (int j = 0; j < arr[0].length; j++) {
-            int colMax = Integer.MIN_VALUE;
-            for (int i = 0; i < arr.length; i++) {
-                colMax = Math.max(colMax, arr[i][j]);
+
+            // Check maximum in that column
+            boolean flag = true;
+
+            for(int k = 0; k < matrix.length; k++)
+            {
+                if(matrix[k][col] > min)
+                {
+                    flag = false;
+                    break;
+                }
             }
-            minOfColMaxs = Math.min(minOfColMaxs, colMax);
+
+            if(flag)
+            {
+                ans.add(min);
+            }
         }
-        if (maxOfRowMins == minOfColMaxs) {
-            return List.of(maxOfRowMins);
-        }  
-        return new ArrayList<>();
+
+        return ans;
     }
 }
