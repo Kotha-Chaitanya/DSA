@@ -4,7 +4,7 @@ class Solution {
         return "";
         char arr[]=s.toCharArray();
 
-        for(int i=0;i<s.length()/2;i++)
+        for(int i=0;i<arr.length/2;i++)
         {
             if(arr[i]!='a')
             {
