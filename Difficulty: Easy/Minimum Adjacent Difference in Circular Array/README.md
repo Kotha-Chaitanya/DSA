@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/minimum-absloute-difference-between-adjacent-elements-in-a-circular-array-1587115620/1?source=explore">Minimum Adjacent Difference in Circular Array</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given an array <strong>arr[]</strong> where integers arranged in a circular fashion. Return the minimum absolute difference between adjacent elements.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = [8, -8, 9, -9, 10, -11, 12]
+<strong>Output: </strong>4<strong>
+Explanation: </strong>Adjacent absolute differences are 16, 17, 18, 19, 21, 23, and 4 (between first and last). The minimum is 4.</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = [10, -3, -4, 7, 6, 5, -4, -1]
+<strong>Output: </strong>1<strong>
+Explanation: </strong>Adjacent absolute differences are 13, 1, 11, 1, 1, 9, 3, and 11 (between first and last). The minimum is 1.</span>
+</pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Arrays</code>&nbsp;
