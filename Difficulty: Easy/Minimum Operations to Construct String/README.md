@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/type-it--170645/1?source=explore">Minimum Operations to Construct String</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given a string <strong>s</strong>, find the minimum number of operations required to construct s starting from an empty string. </span><span style="font-size: 18px;">You can perform the following operations:</span></p><ul><li><span style="font-size: 18px;">Append a single character to the end of the current string.</span></li><li><span style="font-size: 18px;">Append the entire current string to itself. This operation can be performed at most once.</span></li></ul><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input:</strong> s = "abcabca"
+<strong>Output:</strong>&nbsp;5
+<strong>Explanation</strong>: One optimal sequence is: a -&gt; ab -&gt; abc -&gt; abcabc -&gt; abcabca
+</span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>s = "abcdefgh"
+<strong>Output:&nbsp;</strong>8
+<strong>Explanation</strong>: No useful duplication is possible, so each character is appended individually: a -&gt; ab -&gt; abc -&gt; abcd -&gt; abcde -&gt; abcdef -&gt; abcdefg -&gt; abcdefgh
+</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Strings</code>&nbsp;
