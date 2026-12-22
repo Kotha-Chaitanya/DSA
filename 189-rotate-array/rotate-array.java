@@ -5,15 +5,15 @@ class Solution {
         reverse(nums,0,k-1);
         reverse(nums,k,nums.length-1);
     }
-    public void reverse(int nums[],int left,int right)
+   public void  reverse(int arr[],int i,int j)
     {
-        while(left<right)
+        while(i<j)
         {
-            int temp=nums[left];
-            nums[left]=nums[right];
-            nums[right]=temp;
-            left++;
-            right--;
+            int temp=arr[i];
+            arr[i]=arr[j];
+            arr[j]=temp;
+            i++;
+            j--;
         }
     }
 }
